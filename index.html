@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Image Uploader & Saver</title>
+    <style>
+        /* ... (Keep all your CSS styles here just as they were) ... */
+        body { font-family: system-ui, -apple-system, sans-serif; display: flex; flex-direction: column; align-items: center; background-color: #f4f4f9; color: #333; margin-top: 50px; }
+        .container { background: white; padding: 30px; border-radius: 8px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); text-align: center; }
+        #preview { max-width: 100%; max-height: 300px; margin-top: 20px; display: none; border-radius: 4px; border: 1px solid #ccc; }
+        .controls { margin-top: 20px; display: flex; flex-direction: column; gap: 15px; align-items: center; }
+        button { padding: 10px 20px; background-color: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; display: none; }
+        button:hover { background-color: #0056b3; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Insert & Save Image</h2>
+        <div class="controls">
+            <input type="file" id="imageInput" accept="image/*">
+            <img id="preview" alt="Your uploaded image preview">
+            <button id="saveBtn">Save Image to Computer</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script> 
+
+</body>
+</html>
